@@ -6,12 +6,10 @@ import { useEffect } from "react";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useSearchParams } from "next/navigation";
-
 import Footer from "@/components/Footer"
 import Header from '@/components/Header';
 import Button from "@/components/Button";
-import styles from './page.module.css';
-
+import styles from "./page.module.css";
 
 export default function PrincipalPage() {
     const router = useRouter()
