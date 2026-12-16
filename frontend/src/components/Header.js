@@ -1,6 +1,6 @@
 "use client"
 import Button from "@/components/Button";
-import styles from "./header.module.css";
+import styles from "./Header.module.css";
 import { useRouter } from "next/navigation";
 import { useSearchParams } from "next/navigation";
 
